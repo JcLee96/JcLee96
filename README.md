@@ -17,6 +17,7 @@
 
 #### **AI Solution Team @ Korea DeepLearning** | *AI Engineer* | 2026.08.31 ~ 
 * Document AI(Parsing Task) Model/Module 개발
+* Document AI Agent 개발(RAG System)
 
 #### **SteelDefectX 결함 이미지 기반 Decoder-Only VLM 적용** | *Personal Project* | 2026.07 ~ 2026.08
 * Long-CLIP(ViT-L/14) 기반 논문 재현 : 분류·세그멘테이션·속성 ablation·검색 4개 태스크
